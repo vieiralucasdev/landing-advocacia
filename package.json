@@ -6,9 +6,14 @@
   "type": "module",
   "scripts": {
     "dev": "node dev.mjs",
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "deploy": "node build.mjs && wrangler deploy",
+    "preview": "wrangler dev"
   },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
   }
 }
